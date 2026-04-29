@@ -1,0 +1,849 @@
+radxa-overlays (0.2.21) noble; urgency=medium
+
+  [ liangyuanjin ]
+  * feat: add cam0-radxa-camera-13m-214 overlays for rock-5t
+  * feat: add cam1-radxa-camera-13m-214 overlays for rock-5t
+
+  [ Nascs Fang ]
+  * feat: add uart7 and uart14 for q6a
+  * fix: add missing gpio exclusives for qcs6490 q6a overlays
+
+  [ Jiali Chen ]
+  * feat: rock-4c-plus: add support for Waveshare 2-CH CAN FD HAT
+
+  [ Xinming Chen ]
+  * fix: radxa-cm3i: ov5647 uses pwdn-gpios instead of regulator
+  * fix: cm3i: drive gpio3_b2 high to ensure compatibility
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 29 Apr 2026 09:01:45 +0000
+
+radxa-overlays (0.2.20) noble; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * chore: add Allwinner SoC repo
+
+  [ Xinming Chen ]
+  * chore: add MAX98357A pin connect description
+  * Overlay: remove rk3568 CAN support
+  * chore: 3a: optimize dsi backlight & add pin info
+
+  [ Nascs Fang ]
+  * feat: add qcs9075 overlays
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/upload-artifact from 6 to 7
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 03 Apr 2026 08:04:43 +0000
+
+radxa-overlays (0.2.19) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: qualcomm: Add qcs9075-usb0-peripheral
+
+  [ Chongbiao Chen ]
+  * chore: disable dragon q6a uart12
+
+  [ ZHANG Yuntian ]
+  * fix: allow multiple cameras to be used on NX4
+  * fix: incorrect file extension
+  * fix: include path
+
+  [ SongJun Li ]
+  * feat: rock-5a-spi-flash: Add support for radxa e54c
+
+  [ Jiali Chen ]
+  * fix: allwinner: some Hack for linux-aw2511
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 19 Mar 2026 11:27:53 +0000
+
+radxa-overlays (0.2.18) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: use effective compatible to enable spidev
+  * fix: refactor radxa-zero-spi-b-waveshare35
+  * fix: radxa-zero-led-*-off: add gpio-line-names
+  * fix: hide radxa-zero2-radxa-25w-poe
+
+  [ Feng Zhang ]
+  * fix: cubie-a7a: radxa display: correct power supply
+
+  [ William Norman ]
+  * feat: add drm display for q6a waveshare 3.5 inch lcd
+
+  [ Stefan Schüller ]
+  * feat: Added st7789 pi-1.14-lcd
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sat, 14 Feb 2026 03:23:47 +0000
+
+radxa-overlays (0.2.17) noble; urgency=medium
+
+  [ Xinming Chen ]
+  * rock-3b:dsi1 add 2 lan 8hd overlay
+
+  [ Chongbiao Chen ]
+  * fix: define QCOM_SCM_VMID_SELF_OWNER if not define
+  * chore: add linux-qc2509 build test
+
+  [ ZHANG Yuntian ]
+  * ci: update test coverage
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 06 Feb 2026 02:40:42 +0000
+
+radxa-overlays (0.2.16) noble; urgency=medium
+
+  [ Sophon ]
+  * qcom: Update KVM overlay for q6a
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 02 Feb 2026 06:11:52 +0000
+
+radxa-overlays (0.2.15) noble; urgency=medium
+
+  [ Chongbiao Chen ]
+  * chore: set I2C clock frequency to 100 kHz
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 30 Jan 2026 03:35:27 +0000
+
+radxa-overlays (0.2.14) noble; urgency=medium
+
+  [ SongJun Li ]
+  * feat: add poe-hat overlay for q6a
+  * feat: add radxa-camera-13m overlay for q6a
+  * fix: radxa-dragon-q6a-radxa-camera-13m: Fix camera reset GPIO polarity
+
+  [ ZHANG Yuntian ]
+  * fix: limit package release to related SoC repo
+  * fix: newer kernel uses different extension
+  * fix: update with new pinctrl group
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 29 Jan 2026 11:13:08 +0000
+
+radxa-overlays (0.2.13) noble; urgency=medium
+
+  [ SongJun Li ]
+  * feat: add radxa-camera-4k overlay for q6a
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 20 Jan 2026 03:49:50 +0000
+
+radxa-overlays (0.2.12) noble; urgency=medium
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/upload-artifact from 5 to 6
+
+  [ Jiali Chen ]
+  * fix: set compatible to "unknown" for meson-g12-usb*dtso
+  * fix: set compatible to "unknown" for meson-g12-uart-ao-a
+
+  [ Feng Zhang ]
+  * overlay: cubie-a7a: add sunxi-ac101
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 19 Jan 2026 02:34:58 +0000
+
+radxa-overlays (0.2.11) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: amlogic: some Hack for linux-qcom
+  * feat: amlogic: add radxa-zero2-radxa-display-8hd
+
+  [ CodeChenL ]
+  * feat: add pkg.conf.template
+
+  [ Feng Zhang ]
+  * fix: allwinner: Fix the wrong description information
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 29 Dec 2025 09:17:14 +0000
+
+radxa-overlays (0.2.10) noble; urgency=medium
+
+  [ Mitchell Ma ]
+  * feat: add Waveshare IMX415 8MP camera support for ROCK 5B+
+  * feat: add radxa-nx4-c200 overlay support
+
+  [ Nascs Fang ]
+  * feat: add waveshare 3.5 inch model b
+  * feat: add ssd1306 oled for q6a
+  * feat: add mcp2515 for q6a
+
+  [ rjgawuie ]
+  * feat: add waveshare 3.5 inch model c
+
+  [ Feng Zhang ]
+  * overlay: allwinner: Add cubie a7s support
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/checkout from 5 to 6
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 08 Dec 2025 10:19:36 +0000
+
+radxa-overlays (0.2.9) noble; urgency=medium
+
+  [ rjgawuie ]
+  * Add i2c12 for qcs6490
+
+  [ Nascs Fang ]
+  * fix: delete q6a i2c12
+  * feat: add i2c0/2/6/14
+
+  [ Jiali Chen ]
+  * fix: rk3399-spi1-waveshare35: remove ads7846
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 27 Nov 2025 08:32:45 +0000
+
+radxa-overlays (0.2.8) noble; urgency=medium
+
+  [ SongJun Li ]
+  * overlay: qcom: radxa-dragon-q6a: add 8hd support
+  * fix: radxa-dragon-q6a-radxa-8hd: fix lcd panel reset gpio polarity
+
+  [ rjgawuie ]
+  * Add spi6/7/12/14 cs0 spidev for qcs6490
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 06 Nov 2025 06:47:55 +0000
+
+radxa-overlays (0.2.7) noble; urgency=medium
+
+  [ HE Zhengyu ]
+  * feat: add kernel version check for dtso
+
+  [ Feng Zhang ]
+  * overlays: allwinner: cubie-a7z: add edp sound card support
+
+  [ rjgawuie ]
+  * add uart6/12 dts for qcs6490.
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/upload-artifact from 4 to 5
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 04 Nov 2025 07:42:01 +0000
+
+radxa-overlays (0.2.6) noble; urgency=medium
+
+  [ Ken Wang ]
+  * overlays: delete uart7 for rock5t-industrial
+  * rk3588: mark enable sfc overlay as unknown
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 23 Oct 2025 06:39:39 +0000
+
+radxa-overlays (0.2.5) noble; urgency=medium
+
+  [ Ken Wang ]
+  * overlay: i2c3m3: modify the correct compatible
+  * overlay: delete rock-5t-industrial
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 22 Oct 2025 10:25:32 +0000
+
+radxa-overlays (0.2.4) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: rock-4c-plus: remove virtual_pd node
+  * fix: rock-4c-plus-raspi-7inch: switch panel driver
+  * fix: rk3399: change some deprecated overlays metadata
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 21 Oct 2025 08:30:22 +0000
+
+radxa-overlays (0.2.3) noble; urgency=medium
+
+  [ Ken Wang ]
+  * overlays: add some overlays for rock5t-Industrial
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 15 Oct 2025 09:10:32 +0000
+
+radxa-overlays (0.2.2) noble; urgency=medium
+
+  [ voxpop9 ]
+  * Waveshare 2.0 Inch SPI screen
+
+  [ Guoguo ]
+  * feat: add qcom
+  * feat: update qcom overlay for linux-qcom 6.17.1
+
+  [ Mitchell Ma ]
+  * feat: add spiflash support for radxa-e24c
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 14 Oct 2025 02:37:34 +0000
+
+radxa-overlays (0.2.1) noble; urgency=medium
+
+  [ Mitchell Ma ]
+  * feat: add some overlays support for Radxa E24C
+  * feat: update some overlays related to rk3528 dwc3 host/otg
+
+  [ Feng Zhang ]
+  * feat: add more overlays for cubie-a5e
+  * feat: allwinner: a733: add more overlays
+
+  [ Jiali Chen ]
+  * feat: radxa-cubie-a5e: add Radxa Camera 4K/13M support
+
+  [ 凌渊之尘 ]
+  * fix: change buswidth and regwidth to 8
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 26 Sep 2025 07:12:30 +0000
+
+radxa-overlays (0.2.0) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: cubie-a7a-radxa-camera-8m-219: set to right isp pipeline
+
+  [ Mitchell Ma ]
+  * feat: remove otg host mode support for radxa-cm4-io
+
+  [ ZHANG Yuntian ]
+  * fix: restore custom features
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 08 Sep 2025 06:29:40 +0000
+
+radxa-overlays (0.1.34) noble; urgency=medium
+
+  [ SongJun Li ]
+  * overlays: allwinner: cubie-a7a: modify some fan settings
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/checkout from 4 to 5
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 20 Aug 2025 12:23:37 +0000
+
+radxa-overlays (0.1.33) noble; urgency=medium
+
+  [ Feng Zhang ]
+  * overlays: allwinner: cubie-a7a: add radxa display 10fhd
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 12 Aug 2025 09:48:28 +0000
+
+radxa-overlays (0.1.32) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: allwinner: change goodix driver
+
+  [ SongJun Li ]
+  * overlay: allwinner: Add CONFIG_ARCH_SUN60IW2 and reorganize overlays
+  * overlay: cubie-a7a: add radxa 25w poe+ hat support
+  * overlay: allwinner: Rename PWM pin nodes in sun60iw2p1-pwm1-2 overlay
+
+  [ Feng Zhang ]
+  * fix: allwinner: camera: change the titie
+
+  [ Ken Wang ]
+  * overlay: update some overlay
+
+  [ dependabot[bot] ]
+  * chore(deps): bump actions/download-artifact from 4 to 5
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 08 Aug 2025 11:31:03 +0000
+
+radxa-overlays (0.1.31) noble; urgency=medium
+
+  [ Ken Wang ]
+  * overlays: add some overlays for radxa cm4 io
+
+  [ Feng Zhang ]
+  * overlay: cubie-a7a: add radxa camera support
+  * overlay: cubie-a7a: add radxa display 8hd support
+  * overlay: camera: add cubie-a7z compatibility
+
+  [ SongJun Li ]
+  * overlay: allwinner: add cubie a7a/a7z 40pin support
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sat, 02 Aug 2025 09:14:04 +0000
+
+radxa-overlays (0.1.30) noble; urgency=medium
+
+  [ Ken Wang ]
+  * overlays: add some overlay
+
+  [ Zhaoming Luo ]
+  * feat: add mali-enable for rk3399
+
+  [ Feng Zhang ]
+  * overlay: cubie-a5e: display-8hd: using enable-gpio
+  * overlay: cubie-a5e: camera-8m: add missing mipi0 node
+  * overlay: cubie-a5e: usb3: Disable conflicting nodes
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 30 Jul 2025 08:16:43 +0000
+
+radxa-overlays (0.1.29) noble; urgency=medium
+
+  [ SongJun Li ]
+  * Add radxa cubie a5e and sun55iw3p1 overlays
+
+  [ Feng Zhang ]
+  * cubie a5e: add radxa 8HD display and 8M camera
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 25 Jul 2025 09:10:03 +0000
+
+radxa-overlays (0.1.28) noble; urgency=medium
+
+  [ Mitchell Ma ]
+  * fix: rock-4: rpi-7inch: change raspits,tc358762 compatible and timings
+  * feat: add radxa 23w poe overlay for rock 4
+
+  [ Jiali Chen ]
+  * feat: add allwinner supports
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 15 Jul 2025 10:17:12 +0000
+
+radxa-overlays (0.1.27) noble; urgency=medium
+
+  [ Andrew Yong ]
+  * feat: Add DeskPi Mini Cube for Radxa CM5 (radxa,cm5-rpi-cm4-io)
+
+  [ Jiali Chen ]
+  * fix: rk356x: change raspits,tc358762 compatible and timings
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 26 Jun 2025 04:00:52 +0000
+
+radxa-overlays (0.1.26) noble; urgency=medium
+
+  [ Jiali Chen ]
+  * fix: add `gpios` of `pwm-gpio`
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 18 Jun 2025 10:30:36 +0000
+
+radxa-overlays (0.1.25) noble; urgency=medium
+
+  [ 凌渊之尘 ]
+  * Add screen overlays
+
+  [ Nascs Fang ]
+  * feat: add  aic8800 for radxa-cm3i-io
+
+  [ gvsyn ]
+  * Add TC358743 DTS
+
+  [ Mitchell Ma ]
+  * feat: add radxa camera 13m 214 support for rock-4d and cm4-io
+
+  [ SongJun Li ]
+  * overlays: enable radxa 25w poe for ROCK 4D
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 28 May 2025 13:02:30 +0000
+
+radxa-overlays (0.1.24) noble; urgency=medium
+
+  [ Nascs Fang ]
+  * feat: add rpi 7'inch touch screen for radxa cm4 rpi cm4 io
+  * feat: add radxa 8m 219 camera for radxa cm4 rpi cm4 io
+  * feat: add watchdog for rk3576
+  * feat: add 40-PIN overlays for radxa cm4 rip cm4 io
+
+  [ Mitchell Ma ]
+  * overlays: rock-4d: increase the drive strength of i2c4 on rpi v1_3
+
+  [ Ken Wang ]
+  * overlay: add some csi and dsi for radxa cm4 io
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 30 Apr 2025 09:41:30 +0000
+
+radxa-overlays (0.1.23) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * rk3576: add options to change OTG0 dr_mode
+
+  [ Ken Wang ]
+  * feat: add hdmi 8k for rock 5t
+
+  [ Chen Jiali ]
+  * feat: add mali-enable for rk356x and rk3576
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 17 Apr 2025 09:05:40 +0000
+
+radxa-overlays (0.1.22) noble; urgency=medium
+
+  [ Stephen Chen ]
+  * feat: add rk3576 overlay
+  * fix: build CAN dtbo when CONFIG_CPU_RK3576 is defined
+  * fix: add "can1" to "exclusive" for rk3576 can1 dtbo
+
+  [ ZHANG Yuntian ]
+  * fix: add missing exclusives
+  * fix: remove mistakenly committed file
+  * chore: add missing build dependency
+  * feat: add rk2410-nocsf build test
+
+  [ Chen Jiali ]
+  * feat: add rk3308-spi1-enc28j60
+
+  [ Mitchell Ma ]
+  * fix: changed the i2c pinctrl of radxa-cm3-io rpi v1p3 cam1 to i2c0
+  * fix: changed the i2c pinctrl of radxa-cm3-io okdo 5mp cam1 to i2c0
+  * feat: add display and camera support for rock 4d
+  * feat: update rk3576 overlays to support rock 4d
+  * feat: fix rk3576 and rock 4d overlays metadata
+
+  [ lisongjun ]
+  * feat: add rk3588-sfc-enable
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 03 Apr 2025 10:31:54 +0000
+
+radxa-overlays (0.1.21) noble; urgency=medium
+
+  [ Mitchell Ma ]
+  * fix: remove uart8-m1 support for radxa-cm3j-rpi-cm4-io
+  * feat: rk3568 npu add cm3j-rpi-cm4-io support
+
+  [ ZHANG Yuntian ]
+  * chore: add missing build dependency
+
+  [ Chen Jiali ]
+  * feat: add rk3568-i2s3-m0
+  * fix: mcp2515: change all clock-frequency to 8000000
+  * feat: add rk3308-spi1-mcp2515-8mhz
+
+  [ Enrique Hernández Bello ]
+  * feat: adds rk3399-spi1-cs-gpio-slb9670
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 04 Mar 2025 01:58:40 +0000
+
+radxa-overlays (0.1.20) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * fix: update linux-rk2410 header package URL
+  * feat: add rk3308-uart1-full
+
+  [ Ken Wang ]
+  * feat: add vp1 for 8K HDMI output
+
+  [ Chen Jiali ]
+  * feat: add rock-3ab-max98357a
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 12 Dec 2024 06:02:04 +0000
+
+radxa-overlays (0.1.19) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * feat: add RK3576 SoC and rk2410 kernel support
+
+  [ Ken Wang ]
+  * feat: add overlays description for rock 5t
+
+  [ Chen Jiali ]
+  * feat: rockchip: completion of renamed macro definitions
+
+  [ Logan147 ]
+  * feat: add radxa-zero-spi-b-waveshare13
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 25 Nov 2024 08:48:12 +0000
+
+radxa-overlays (0.1.18) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * feat: add rk3588-uart1-m1
+  * fix: fiq_debugger must be disabled when using uart2-m0 pins
+  * feat: clean additional files created by DKMS build
+  * feat: add (non-working) GPIO IR overlay
+  * docs: explicitly require all GPIOs to be listed in exclusive
+
+  [ Chen Jiali ]
+  * feat: add overlay rk3308-pdm-m2
+  * feat: add rk3568-hdmi-disable and rockchip-gpu-disable
+
+  [ Ken Wang ]
+  * feat: add dsi1_backlight enable-gpios and change vcc_lcd_mipi1 enable gpio
+  * feat: cm3: enable dual imx219 camera
+
+  [ 叶离 ]
+  * feat:add radxa-zero-spi-b-waveshare35b
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 19 Nov 2024 06:44:20 +0000
+
+radxa-overlays (0.1.17) jammy; urgency=medium
+
+  [ Ken Wang ]
+  * add some overlays support for rock 5t
+
+  [ Chen Jiali ]
+  * feat: add rockchip-uart-dma
+
+  [ ZHANG Yuntian ]
+  * fix: correctly disable FIQ debugger
+  * refactor: reuse existing FIQ debugger overlay
+  * feat: add pcf8563 overlay
+
+  [ Nascs Fang ]
+  * feat: add PCIe2x1 on rock 3a
+
+  [ vickash ]
+  * Add zero3 to rk3568-i2c5-m0.dts
+  * Add rock-3c to rk3568-i2c5-m0.dts
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 08 Oct 2024 10:33:31 +0000
+
+radxa-overlays (0.1.16) jammy; urgency=medium
+
+  [ Chen Jiali ]
+  * feat: rk3588: add two i2s2 sound card
+
+  [ Ken Wang ]
+  * update some overlays for radxa cm5 io
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 29 Aug 2024 05:57:35 +0000
+
+radxa-overlays (0.1.15) jammy; urgency=medium
+
+  [ Ken Wang ]
+  * add i2c/pwm for radxa cm5 rpi cm4 io
+
+  [ ZHANG Yuntian ]
+  * fix: resolve some build warnings
+  * fix: consolidate CI workflows
+  * docs: update build guide
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Mon, 19 Aug 2024 07:04:36 +0000
+
+radxa-overlays (0.1.14) jammy; urgency=medium
+
+  [ Nascs Fang ]
+  * fix: delete cm3-io waveshare35 support
+  * fix: replace the interrupt pin from gpio3_c6 to gpio4_c5
+  * feat: add waveshare lcd for 5a/5c/5d
+
+  [ ZHANG Yuntian ]
+  * fix: update GPIOZ_6's interrupt number
+
+  [ Ken Wang ]
+  * cm5io: add dwc3 host and devices support
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 14 Aug 2024 05:48:26 +0000
+
+radxa-overlays (0.1.13) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * fix: clean up RK3568 SPI3 exclusive
+
+  [ Mitchell Ma ]
+  * overlays: rk3588: add pull-up on i2c3-m1 and i2c8-m4
+  * overlays: disable i2c1-m0 for ROCK5B/ROCK5B+
+  * overlays: enable radxa 25w poe for ROCK5B+
+
+  [ Feng Zhang ]
+  * rock 5d: add radxa 8mp camera support on camera interface
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 08 Aug 2024 03:35:38 +0000
+
+radxa-overlays (0.1.12) jammy; urgency=medium
+
+  [ Feng Zhang ]
+  * rock 5d: add antenna toggle switch
+
+  [ ZHANG Yuntian ]
+  * feat: add overlays to turn off power supply to ROCK 4 USB ports
+  * feat: add missing RK3399 PWM overlays
+  * fix: do not disable regulator to override power
+  * fix: update USB regulator overlay description
+
+  [ Nascs Fang ]
+  * fix: remove i2c4-m3 from rock-5b-plus
+  * feat: open i2c8-m4 for rock-5b-plus
+  * feat: open uart4-m2 for rock-5b-plus
+
+  [ SongJun Li ]
+  * feat: add rock 2f to the overlays of the rk3528 series
+  * feat: add medge-rk3528a io board to the overlays of the rk3528 series
+
+  [ Stephen Chen ]
+  * feat: radxa-e52c: add support for setting usb host and peripheral mode
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 01 Aug 2024 02:25:53 +0000
+
+radxa-overlays (0.1.11) jammy; urgency=medium
+
+  [ CodeChenL ]
+  * fix: add missing #address-cells and #size-cells properties
+  * fix: remove the null ranges property
+  * fix: correct wrong device tree node name
+  * fix: add missing node numbers
+  * fix: add missing interrupt-parent property
+  * fix: remove redundant pinctrl and cs-gpios definitions
+  * fix: modify correct node index
+
+  [ ZHANG Yuntian ]
+  * fix: print warning message
+  * fix: update broken link
+  * fix: correct grammar issues
+  * fix: document the new distribution method
+  * fix: add comment to note why we need to adjust system settings
+
+  [ bsp ]
+  * rk3588: add i2s1_8ch dummy sound card overlay
+
+  [ Nascs Fang ]
+  * feat: add w5500 support for rk3568-spi3
+
+  [ Ken Wang ]
+  * overlays: enable uart7-m2 for rock5b+
+  * overlays: add some camera support for rock5b+
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 09 Jul 2024 08:22:14 +0000
+
+radxa-overlays (0.1.10) jammy; urgency=medium
+
+  [ Feng Zhang ]
+  * arm64: rockchip: add rock 5d overlays
+
+  [ Ken Wang ]
+  * add radxa cm5 io rpi camera v13 and update csi0 camera-module-index
+  * add radxa camera 8m 219 for rock 5a/b
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 27 Jun 2024 08:22:12 +0000
+
+radxa-overlays (0.1.9) jammy; urgency=medium
+
+  [ Alvin Xie ]
+  * fix: modify rock5 poe fan cooling maps
+  * feat: add cm3j rpi cm4 io camera overlays
+  * feat: add radxa cm3j rpi cm4 io 7inch touchscreen overlays
+  * feat: add cm3j rpi cm4 io 40pin overlays
+  * feat: add radxa cm3j rpi cm4 io 40 pin pwm overlay
+
+  [ Feng Zhang ]
+  * add rock 5b otg port1 dts
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 19 Jun 2024 08:19:36 +0000
+
+radxa-overlays (0.1.8) jammy; urgency=medium
+
+  [ CodeChenL ]
+  * feat: add rk3588-mali-enable
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 07 Jun 2024 01:59:27 +0000
+
+radxa-overlays (0.1.7) jammy; urgency=medium
+
+  [ Alvin Xie ]
+  * feat: add radxa zero3 poe overlay
+  * feat: add rock 2a radxa poe overlay
+  * fix: add pcie power supply for rock 2a pcie overlay
+
+  [ Ken Wang ]
+  * overlays: delete duplicate dts
+  * add rk3588-disable-sdhci
+
+  [ Nascs Fang ]
+  * feat: add i2c7-m3 for rock 5a and rock 5c
+
+  [ CodeChenL ]
+  * fix: installation with deb without compile rk3588 can overlays
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 28 May 2024 10:15:41 +0000
+
+radxa-overlays (0.1.6) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * feat: add radxa-zero-emmc-full-speed.dts
+  * format: use multiline text instead of \n
+  * fix: use constant instead of magic numbers
+  * format: reorder overlays alphabetically
+  * feat: add CM3 LVDS overlay
+
+  [ Alvin Xie ]
+  * rock 5a/5c: modify rpi 7inch display proch
+  * rock 5c: add spi module support
+
+  [ RadxaMitchell ]
+  * update rk3588-i2c6-m0.dts
+  * fix: rk3588-spi0-m1-cs0-mcp2515-8mhz.dts
+
+  [ Feng Zhang ]
+  * arm64: overlays: Add overlay description for rock 5c
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Thu, 16 May 2024 07:13:01 +0000
+
+radxa-overlays (0.1.5) jammy; urgency=medium
+
+  [ Nascs Fang ]
+  * rock 3c: add exclusive for i2c3
+  * rockchip: extracted from waveshare35 public section
+
+  [ Radxa-Alvin ]
+  * rk3568 npu add rock 3c and zero3 support
+
+  [ Alvin Xie ]
+  * zero3: add radxa camera 8m
+  * add cs003 display
+
+  [ Ken Wang ]
+  * radxa cm5 rpi cm4 io: modify camera config for dual cameras
+  * add and update overlays for radxa-cm5-rpi-cm4-io
+  * modify rock5b+ display backlight pwm polarity
+  * add and update some overlays for rock5itx
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Fri, 26 Apr 2024 09:19:08 +0000
+
+radxa-overlays (0.1.4) jammy; urgency=medium
+
+  [ Feng Zhang ]
+  * rock 5a/5c: raspi-7inch-tc: add display-timing
+
+  [ Alvin Xie ]
+  * radxa cm3i io: modify okdo 5mp config for dual cameras
+
+  [ Stephen Chen ]
+  * add rk3588-enable-sdhci
+
+  [ Nascs Fang ]
+  * radxa zero: add pwm overlays
+  * radxa zero: add led-8-off dtsi
+  * radxa zero: add uart-ao-b-89 for v1.51 and later
+
+  [ Peiyu Wu ]
+  * add Waveshare 3.5inch RPi LCD (C) support for rock-3c
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 23 Apr 2024 06:33:00 +0000
+
+radxa-overlays (0.1.3) jammy; urgency=medium
+
+  [ SongJun Li ]
+  * rock 2a: add eeprom support on i2c1-m0
+  * rock 2a: add tve support
+  * rock 2a: modify usb otg compatible to unknown
+  * rock 2a: add usb host and peripheral support
+
+  [ Ken Wang ]
+  * update rk3588-pwm1-m2 compatible
+  * modify rock5b+ display backlight pwm polarity
+
+  [ Stephen Chen ]
+  * rock 2a: add PCIe support
+
+  [ CodeChenL ]
+  * fix: display backlight pwm polarity use macro variables
+  * refactor: ROCK series overlays are replaced with reference syntax
+  * refactor: all amlogic overlays are replaced with reference syntax
+  * refactor: ZERO series overlays are replaced with reference syntax
+  * refactor: Radxa S0 overlay are replaced with reference syntax
+
+  [ Alvin Xie ]
+  * radxa cm3i io: modify camera config for dual cameras
+  * radxa cm5 io: modify camera config for dual cameras
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Tue, 16 Apr 2024 07:20:09 +0000
+
+radxa-overlays (0.1.2) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * fix: trigger rebuild_overlays after installing
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sun, 07 Apr 2024 12:03:40 +0000
+
+radxa-overlays (0.1.1) jammy; urgency=medium
+
+  [ ZHANG Yuntian ]
+  * docs: add code style requirement and update CI badges
+  * fix: correct meson g12 watchdog overlay naming
+  * fix: only build rockchip overlays when rockchip arch is defined
+  * fix: add missing cm3-rpi-cm4-io compatible
+  * fix: add more diagnostic messages
+
+  [ CodeChenL ]
+  * refactor: all compute module overlays are replaced with reference syntax
+  * refactor: all rk3308 overlays are replaced with reference syntax
+  * refactor: all rk3328 overlays are replaced with reference syntax
+  * refactor: all rk3399 overlays are replaced with reference syntax
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Sun, 07 Apr 2024 09:25:40 +0000
+
+radxa-overlays (0.1.0) jammy; urgency=medium  
+
+  [ "Radxa Computer Co., Ltd" ]
+  * Initial release
+
+ -- "Radxa Computer Co., Ltd" <dev@radxa.com>  Wed, 03 Apr 2024 14:47:29 +0800

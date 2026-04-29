@@ -1,0 +1,175 @@
+/dts-v1/;
+/plugin/;
+
+#include <dt-bindings/gpio/gpio.h>
+#include <dt-bindings/pinctrl/rockchip.h>
+#include <dt-bindings/display/drm_mipi_dsi.h>
+#include "dt-bindings/display/drm_mipi_dsi_overlay.h"
+#include <dt-bindings/interrupt-controller/irq.h>
+#include <dt-bindings/pwm/pwm.h>
+
+/ {
+	metadata {
+		title = "Enable Radxa Display 10HD";
+		compatible = "radxa,cm3i-io";
+		category = "display";
+		exclusive = "dsi0", "vp1";
+		description = "Enable Radxa Display 10HD.";
+	};
+};
+
+&{/} {
+	vcc_lcd_dsi0: vcc-lcd-dsi0 {
+		status = "okay";
+		compatible = "regulator-fixed";
+		regulator-name = "vcc_lcd_mipi";
+		gpio = <&gpio0 RK_PB0 GPIO_ACTIVE_HIGH>;
+		enable-active-high;
+		regulator-always-on;
+		regulator-state-mem {
+			regulator-off-in-suspend;
+		};
+	};
+
+	vcc_lcd_dsi0_v1p4_board: vcc-lcd-dsi0-v1p4-board {
+		status = "okay";
+		compatible = "regulator-fixed";
+		regulator-name = "vcc_lcd_mipi_v1p4_board";
+		gpio = <&gpio3 RK_PB2 GPIO_ACTIVE_HIGH>;
+		enable-active-high;
+		regulator-always-on;
+		regulator-state-mem {
+			regulator-off-in-suspend;
+		};
+	};
+
+	vcc_tp: vcc-tp {
+		status = "okay";
+		compatible = "regulator-fixed";
+		regulator-name = "vcc_tp";
+		gpio = <&gpio1 RK_PB2 GPIO_ACTIVE_HIGH>;
+		enable-active-high;
+		regulator-always-on;
+		regulator-state-mem {
+			regulator-off-in-suspend;
+		};
+	};
+
+	backlight_dsi0: backlight-dsi0 {
+		status = "okay";
+		compatible = "pwm-backlight";
+		pwms = <&pwm6 0 25000 PWM_POLARITY_INVERTED>;
+		brightness-levels = <0 255>;
+		num-interpolated-steps = <255>;
+		default-brightness-level = <200>;
+	};
+};
+
+&pwm6 {
+	status = "okay";
+};
+
+&dsi0 {
+	status = "okay";
+	#address-cells = <1>;
+	#size-cells = <0>;
+	rockchip,lane-rate = <480>;
+
+	dsi0_panel: panel@0 {
+		status = "okay";
+		compatible = "radxa,display-10hd-ad001";
+		reg = <0>;
+		backlight = <&backlight_dsi0>;
+
+		vdd-supply = <&vcc_lcd_dsi0>;
+		vccio-supply = <&vcc_3v3>;
+		reset-gpios = <&gpio3 RK_PC0 GPIO_ACTIVE_HIGH>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&dsi0_lcd_rst_gpio>;
+
+		ports {
+			#address-cells = <1>;
+			#size-cells = <0>;
+
+			port@0 {
+				reg = <0>;
+				panel_in_dsi0: endpoint {
+					remote-endpoint = <&dsi0_out_panel>;
+				};
+			};
+		};
+	};
+
+	ports {
+		#address-cells = <1>;
+		#size-cells = <0>;
+
+		port@1 {
+			reg = <1>;
+			dsi0_out_panel: endpoint {
+				remote-endpoint = <&panel_in_dsi0>;
+			};
+		};
+	};
+};
+
+&video_phy0 {
+	status = "okay";
+};
+
+&dsi0_in_vp0 {
+	status = "disabled";
+};
+
+&dsi0_in_vp1 {
+	status = "okay";
+};
+
+&vp0_out_dsi0 {
+	status = "disabled";
+};
+
+&vp1_out_dsi0 {
+	status = "okay";
+};
+
+&route_dsi0 {
+	status = "okay";
+	connect = <&vp1_out_dsi0>;
+};
+
+&i2c2 {
+	status = "okay";
+	pinctrl-0 = <&i2c2m0_xfer>;
+	clock-frequency = <400000>;
+	#address-cells = <1>;
+	#size-cells = <0>;
+
+	focaltech: focaltech@38 {
+		status = "okay";
+		compatible = "focaltech,fts";
+		reg = <0x38>;
+		pinctrl-names = "default";
+		pinctrl-0 = <&focaltech_gpio>;
+		focaltech,irq-gpio = <&gpio3 RK_PA7 IRQ_TYPE_LEVEL_LOW>;
+		focaltech,reset-gpio = <&gpio0 RK_PC3 GPIO_ACTIVE_HIGH>;
+		focaltech,display-coords = <0 0 799 1279>;
+		tp-supply = <&vcc_tp>;
+	};
+};
+
+&pinctrl {
+	dsi0-lcd {
+		dsi0_lcd_rst_gpio: dsi0-lcd-rst-gpio {
+			rockchip,pins = <3 RK_PC0 RK_FUNC_GPIO &pcfg_pull_up>;
+		};
+	};
+
+	focaltech {
+		focaltech_gpio: focaltech-gpio {
+			rockchip,pins =
+			<0 RK_PC3 RK_FUNC_GPIO &pcfg_pull_up>,
+			<3 RK_PA7 RK_FUNC_GPIO &pcfg_pull_none>;
+		};
+	};
+};

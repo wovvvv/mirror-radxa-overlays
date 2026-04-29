@@ -1,0 +1,26 @@
+{
+  "*": {
+    "Releases": [
+      "buster",
+      "buster-test",
+      "bullseye",
+      "bullseye-test",
+      "bookworm",
+      "bookworm-test",
+      "sid",
+      "sid-test",
+      "a527-trixie",
+      "a527-trixie-test",
+      "a733-trixie",                                                                                                                                
+      "a733-trixie-test",
+      "a311d-trixie",
+      "a311d-trixie-test",
+      "s905y2-trixie",
+      "s905y2-trixie-test",
+      "qcs6490-noble",
+      "qcs6490-noble-test",
+      "qcs9075-noble",
+      "qcs9075-noble-test"
+    ]
+  }
+}
